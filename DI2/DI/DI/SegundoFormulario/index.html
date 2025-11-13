@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <form class="formulario">
+        <div>
+            <h2>Registro de Usuario</h2>
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1">Nombre Completo</span>
+                <input type="text" class="form-control" id="nombreCompleto" placeholder="Ingresa tu nombre completo"
+                    aria-label="Nombre Completo" aria-describedby="basic-addon1">
+            </div>
+
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" id="correo" placeholder="Tu correo"
+                    aria-label="Correo Electrónico" aria-describedby="basic-addon2">
+                <span class="input-group-text" id="basic-addon2">@example.com</span>
+            </div>
+
+            <div class="mb-3">
+                <label for="basic-url" class="form-label">URL Personalizada</label>
+                <div class="input-group">
+                    <span class="input-group-text" id="basic-addon3">https://example.com/users/</span>
+                    <input type="text" class="form-control" id="url" placeholder="Ingresa tu nombre de usuario"
+                        aria-describedby="basic-addon3 basic-addon4">
+                </div>
+            </div>
+
+            <div class="input-group mb-3">
+                <span class="input-group-text">Monto</span>
+                <input type="text" class="form-control" id="monto" placeholder="Cantidad en dólares"
+                    aria-label="Monto (en USD)">
+                <span class="input-group-text">.00</span>
+            </div>
+
+            <div class="input-group mb-3">
+                <input type="text" class="form-control" id="usuario" placeholder="Usuario" aria-label="Usuario">
+                <span class="input-group-text">@</span>
+                <input type="text" class="form-control" id="usuario" placeholder="Servidor" aria-label="Servidor">
+            </div>
+
+            <div class="input-group">
+                <span class="input-group-text">Comentarios</span>
+                <textarea class="form-control" id="comentario" placeholder="Escribe tus comentarios aquí"
+                    aria-label="Comentarios"></textarea>
+            </div>
+            <button type="submit" id="enviar" class="btn btn-primary">Submit</button>
+
+
+        </div>
+    </form>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>

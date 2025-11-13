@@ -1,0 +1,105 @@
+html {
+    background: #333; /* Establece el color de fondo de la página en gris oscuro */
+    display: flex; /* Utiliza flexbox para el html */
+    justify-content: center; /* Centra el contenido horizontalmente */
+    align-items: center; /* Centra el contenido verticalmente */
+    height: 100%; /* El html ocupa el 100% de la altura de la ventana */
+}
+
+.miFormulario {
+    border: solid 1px red; /* Borde rojo de 1px alrededor del formulario */
+    padding: 10px;         /* Espacio interno de 10px */
+}
+
+.contenedorInputs {
+    border: solid 4px blue; /* Borde azul de 4px alrededor del contenedor de inputs */
+    padding: 10px;           /* Espacio interno de 10px para el contenedor */
+    display: grid;           /* Usa CSS Grid para distribuir los hijos */
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr; /* Cinco filas iguales */
+    grid-template-areas: "nombre apellidos"
+        "opcion opcion"
+        "edad edad"
+        "dninie dninie"
+        "politica politica"; /* Define las áreas de la cuadrícula para los distintos bloques */
+    color: grey;            /* Color de texto gris */
+    text-align: center;     /* Centra el texto en el contenedor */
+}
+
+
+.dninie {
+    display: grid;       /* Utiliza grid para este contenedor */
+    grid-area: dninie;   /* Ubica el contenedor en el área 'dninie' definida en el grid */
+}
+
+.nombre {
+    display: grid;
+    grid-area: nombre;   /* Ubica el contenedor en el área 'nombre' del grid */
+}
+
+.apellidos {
+    display: grid;
+    grid-area: apellidos; /* Ubica el contenedor en el área 'apellidos' del grid */
+}
+
+.edad {
+    display: grid;
+    grid-area: edad;      /* Ubica el contenedor en el área 'edad' del grid */
+}
+
+/* .dni {
+    display: grid;
+    grid-area: dni;
+}
+
+.nie {
+    display: grid;
+    grid-area: nie;
+} */
+
+.politica {
+    display: grid;
+    grid-area: politica; /* Ubica el contenedor en el área 'politica' del grid */
+}
+
+.opcion {
+    display: grid;
+    grid-area: opcion;   /* Ubica el contenedor en el área 'opcion' del grid */
+}
+
+.inputs {
+    border: solid 1px yellow;  /* Borde amarillo de 1px para cada bloque de inputs */
+    padding: 10px;             /* Espacio interno de 10px */
+    display: flex;             /* Utiliza flexbox */
+    flex-direction: column;    /* Los hijos se apilan en columna */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Utilizando el # accedemos al id, si lo hacemos con el punto, accedemos a la clase, lo mejor es utilizar el class para css y el id para js*/
+/*
+.inputs input {
+    background: black;
+}
+*/
